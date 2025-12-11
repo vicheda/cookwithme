@@ -1,0 +1,16 @@
+name = "cooking-buddy-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-10"
+
+# Enable Workers AI
+ai = { binding = "AI" }
+
+# Enable Durable Objects
+[[durable_objects.bindings]]
+name = "COOKING_SESSION"
+class_name = "CookingSession"
+
+# Migrations for Durable Objects
+[[migrations]]
+tag = "v1"
+new_classes = ["CookingSession"]
